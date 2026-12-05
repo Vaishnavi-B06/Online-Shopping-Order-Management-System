@@ -84,21 +84,3 @@ Good to know:
 
 ## 9. API summary
 `/api/auth/login` · `/api/customers` (+ `/:id`, `/:id/addresses`) · `/api/products` · `/api/categories` · `/api/orders` · `/api/payments` · `/api/dashboard/stats` · `/api/health`
-
-## 10. SQL for your viva
-`database/dbms_queries.sql` has examples of CREATE, INSERT, SELECT, WHERE, ORDER BY, UPDATE, DELETE, COUNT/SUM/AVG/MIN/MAX, GROUP BY + HAVING, INNER/LEFT/RIGHT joins, and six subqueries. Run them in MySQL Workbench. The UPDATE and DELETE examples change data, so run them on demo data.
-
-## 11. Common errors and fixes
-| Problem | Fix |
-|---|---|
-| `'node' is not recognized` | Install Node.js, then close and reopen Command Prompt. |
-| `JWT_SECRET is missing` | You have no `.env` file in `backend`. Copy `.env.example` to `.env` and fill it in. |
-| `Access denied for user 'root'` | `DB_PASSWORD` or `DB_USER` in `.env` is wrong. |
-| `Unknown database 'online_shopping'` | Check `DB_NAME`, and that the database exists in Workbench. |
-| `ECONNREFUSED` / cannot connect to MySQL | MySQL service is not running (Windows: Services → MySQL80 → Start) or `DB_PORT` is wrong. |
-| `EADDRINUSE: port 5000` | Something else uses port 5000. Change `PORT` in `.env` (and open that port in the browser; if you use Live Server, edit `API` at the top of `frontend/script.js`). |
-| Page says "Cannot reach the server" | Backend is not running. Run `npm start` in `backend`. |
-| Schema mismatch warning | Compare your table with the list printed in the console. The app will not modify your tables. |
-| Cannot delete a product/customer (409) | It is used by existing orders. This is the foreign key protecting your data. |
-| Admin login fails | Use exactly the `ADMIN_EMAIL` and `ADMIN_PASSWORD` from `.env`, then restart the backend after editing `.env`. |
-| `npm install` fails | Check your internet connection and run Command Prompt again. |
