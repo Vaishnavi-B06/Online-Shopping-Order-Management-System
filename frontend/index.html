@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home - Cartwell</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="index">
+<div id="site-header"></div>
+<main>
+
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <h1>Everyday things, chosen with care.</h1>
+    <p class="lead">Electronics, fashion, home and fitness essentials. Order in a few clicks and follow every order from your account.</p>
+    <div class="row"><a class="btn" href="products.html">Shop now</a><a class="btn ghost" href="register.html">Create account</a></div>
+  </div>
+  <div class="hero-art" id="heroArt"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+</div></section>
+<section class="section reveal"><div class="wrap">
+  <h2>Shop by category</h2><p class="muted">Pick a category to see what is in stock.</p>
+  <div class="grid cats" id="cats"><div class="loader"></div></div>
+</div></section>
+<section class="section reveal"><div class="wrap">
+  <div class="row between"><h2>Featured products</h2><a class="btn ghost sm" href="products.html">View all products</a></div>
+  <div class="grid products" id="featured"><div class="loader"></div></div>
+</div></section>
+<section class="section reveal"><div class="wrap">
+  <h2>Why choose Cartwell</h2>
+  <div class="grid why">
+    <div class="card why-item"><i class="fa-solid fa-truck-fast"></i><h3>Quick dispatch</h3><p class="muted small">Orders move from Pending to Shipped fast, and you can see each step.</p></div>
+    <div class="card why-item"><i class="fa-solid fa-lock"></i><h3>Safe accounts</h3><p class="muted small">Passwords are hashed and never stored as plain text.</p></div>
+    <div class="card why-item"><i class="fa-solid fa-boxes-stacked"></i><h3>Live stock</h3><p class="muted small">Stock shown is read from the database, so you never order what is gone.</p></div>
+    <div class="card why-item"><i class="fa-solid fa-rotate-left"></i><h3>Easy cancellation</h3><p class="muted small">Cancel a Pending order and the stock goes back automatically.</p></div>
+  </div>
+</div></section>
+</main>
+<div id="site-footer"></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="script.js"></script>
+</body></html>

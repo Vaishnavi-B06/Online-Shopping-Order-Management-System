@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register - Cartwell</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="register">
+<div id="site-header"></div>
+<main>
+
+<div class="wrap"><div class="card auth-box" style="max-width:640px">
+  <h1 style="font-size:2rem">Create your account</h1><p class="muted">Your first delivery address is saved with your account.</p>
+  <form id="registerForm" class="form-grid" novalidate>
+    <div class="full"><label for="customer_name">Full name</label><input id="customer_name" name="customer_name" required></div>
+    <div><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+    <div><label for="phone">Phone</label><input id="phone" name="phone" inputmode="numeric" maxlength="15" placeholder="10 digits"></div>
+    <div class="full"><label for="password">Password</label><input id="password" name="password" type="password" minlength="6" required placeholder="At least 6 characters"></div>
+    
+      <div class="full"><label for="street">Street address</label><input id="street" name="street" required></div>
+      <div><label for="city">City</label><input id="city" name="city" required></div>
+      <div><label for="state">State</label><input id="state" name="state" required></div>
+      <div><label for="pincode">Pincode</label><input id="pincode" name="pincode" inputmode="numeric" maxlength="6" pattern="\d{6}" title="6 digits" required></div>
+    <div class="full"><button class="btn block">Create account</button><p class="form-msg" role="alert"></p></div>
+  </form>
+  <p class="muted small">Already registered? <a href="login.html">Log in</a></p>
+</div></div>
+</main>
+<div id="site-footer"></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="script.js"></script>
+</body></html>
